@@ -1,0 +1,23 @@
+{
+    "model": "meta-llama/Meta-Llama-3.1-8B",
+    "top_n": 20,
+    "incremental": true,
+    "average": [
+        {
+            "f_score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+        },
+        {
+            "f_score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+        },
+        {
+            "f_score": 0.16,
+            "precision": 0.16,
+            "recall": 0.16
+        }
+    ],
+    "time": 107.45799851417542
+}

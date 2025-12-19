@@ -1,0 +1,20 @@
+{
+    "date_scores": {
+        "precision": 0.16,
+        "recall": 0.16,
+        "f_score": 0.16
+    },
+    "rouge": {
+        "rouge_1": {
+            "f_score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+        },
+        "rouge_2": {
+            "f_score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+        }
+    },
+    "time": 107.45753240585327
+}
